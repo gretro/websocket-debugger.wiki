@@ -1,4 +1,4 @@
-This page describes the behavior of the WebSocket client library when some events occur.
+This page describes the behavior of the WebSocket Proxy client library when some events occur.
 
 # Creation of the WebSocket proxy
 1. Creation of the WebSocket (or any compatible API, like SockJS).
