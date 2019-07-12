@@ -14,6 +14,3 @@ The goal of this project is to provide tooling to help debug Websocket communica
    - Streams state changes to active DevTools panels
  - DevTools Panel
    - Allows the user to interact with the WebSocket instances
-
-## Flow of messages
-1. Client establishes a connection with a WebSocket.
