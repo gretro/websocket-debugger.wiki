@@ -20,8 +20,8 @@ This page describes the behavior of the WebSocket client library when some event
 2. The WebSocket Proxy picks up the message
 3. The message converter converts the message from binary to text (if required)
 4. The protocol adapter interprets the message and dispatches the right action to alter the state.
-  - Channel joined confirmation
-  - Protocol connection established
+   - Channel joined confirmation
+   - Protocol connection established
 5. The WebSocket Proxy dispatches the action to the Content Page.
 6. The WebSocket Proxy invokes the original callback (with the original message) so the application is notified of the message.
 
@@ -29,8 +29,8 @@ This page describes the behavior of the WebSocket client library when some event
 1. The WebSocket Proxy is invoked with the message instead of the WebSocket.
 2. The message converter converts the message from binary to text (if required)
 3. The protocol adapter interprets the message and dispatches the right action to alter the state
-  - Joining a channel
-  - Sending a message to a channel
-  - Establishing custom protocol connection
+   - Joining a channel
+   - Sending a message to a channel
+   - Establishing custom protocol connection
 4. The WebSocket Proxy dispatches the action to the Content Page.
 5. The WebSocket Proxy forwards the original message to the WebSocket.
